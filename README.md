@@ -167,7 +167,27 @@ them. Like the standard, they are published once and reach everyone on the proje
 
 ### Case studies
 
-#### 1. Rhino panels to Revit families
+#### 1. Stairs captured with their detailing
+
+<img src="images/capture-stair.gif" alt="Planning boxes in Revit become stairs from the library standard, then enlarged plans and sections on sheets" width="100%">
+
+**Capture** reads a finished part of a past project as evidence, measures its real content and turns it into a
+library standard after review. It never changes the source model. Stairs show how far that goes: a stair core is
+captured with its detailing attached, so the standard carries the flights, landings and railings and also the way
+the stair is documented.
+
+Place a planning box where the stair goes, and **Get Geometry** builds the stair to fit the box: in the recording,
+six flights with their railings, turned to the box. **Detail Sheet** then documents it in one step: a plan for every
+level, the section with its annotation, dimensions and two sheets. Four more boxes of different heights follow, each
+built and documented the same way, and moving a box and running it again replaces the old views.
+
+<img src="images/capture-stair-plans.png" alt="Enlarged stair plans for every level, from basement to level 04, generated from the stair standard" width="100%">
+
+<p align="center"><img src="images/capture-stair-glb.gif" alt="The captured stair as a 3D reference with its services, turning in the viewer" width="50%"></p>
+
+The same stair also travels as a 3D reference, here with its services, to turn and check before it is placed.
+
+#### 2. Rhino panels to Revit families
 
 <img src="images/rhino-to-revit.gif" alt="Rhino surface converted to a Revit panel family, then reviewed" width="100%">
 
@@ -177,7 +197,7 @@ form, ready to schedule or export. **8 hours by hand, 5 minutes for 200 panels.*
 
 <img src="images/panelisation.png" alt="Panelisation page in Codex" width="100%">
 
-#### 2. SketchUp, Rhino and CAD into native Revit
+#### 3. SketchUp, Rhino and CAD into native Revit
 
 <img src="images/geometryconvert-floors.gif" alt="GeometryConvert: a SketchUp floor pattern selected, matched to the project's floor types and built as Revit floors" width="100%">
 
@@ -197,9 +217,7 @@ loadable family of the right category. Heavy objects show as boxes until they ar
 Revit builds each family once and reuses it, places the elements, and links what cannot be built cleanly as
 SketchUp faces, so nothing is lost.
 
-#### 3. Areas from the architect's rooms
-
-<p align="center"><img src="images/areas-build.gif" alt="A level plan before and after: areas built from the rooms, with spaces that have no room flagged in red" width="60%"></p>
+#### 4. Areas from the architect's rooms
 
 The area plan is checked work that comes back at every stage. Codex builds an Area Scheme on a level from the
 architect's rooms, by the project's area rules, and ends with a count you can trust.
@@ -210,7 +228,7 @@ In this run 39 areas were built in one Apply. Seventeen roofed spaces with no ro
 total, and the sum was checked: 39 built, 17 flags and 6 already there make the 62 on the level. On one project,
 areas were generated 240 times across the GFA, BUA and NIA schemes.
 
-#### 4. A library of solved rooms
+#### 5. A library of solved rooms
 
 <p align="center"><img src="images/library-3d.gif" alt="Laundry room standard turning in the 3D reference viewer" width="80%"></p>
 
@@ -223,26 +241,6 @@ Choose a size, add it to the room programme or place a planning box in Revit, th
 Move a box and run it again: the content follows.
 
 <img src="images/library.png" alt="Room standards library" width="100%">
-
-#### 5. Stairs captured with their detailing
-
-<img src="images/capture-stair.gif" alt="Planning boxes in Revit become stairs from the library standard, then enlarged plans and sections on sheets" width="100%">
-
-**Capture** reads a finished part of a past project as evidence, measures its real content and turns it into a
-library standard after review. It never changes the source model. Stairs show how far that goes: a stair core is
-captured with its detailing attached, so the standard carries the flights, landings and railings and also the way
-the stair is documented.
-
-Place a planning box where the stair goes, and **Get Geometry** builds the stair to fit the box: in the recording,
-six flights with their railings, turned to the box. **Detail Sheet** then documents it in one step: a plan for every
-level, the section with its annotation, dimensions and two sheets. Four more boxes of different heights follow, each
-built and documented the same way, and moving a box and running it again replaces the old views.
-
-<img src="images/capture-stair-plans.png" alt="Enlarged stair plans for every level, from basement to level 04, generated from the stair standard" width="100%">
-
-<p align="center"><img src="images/capture-stair-glb.gif" alt="The captured stair as a 3D reference with its services, turning in the viewer" width="50%"></p>
-
-The same stair also travels as a 3D reference, here with its services, to turn and check before it is placed.
 
 #### 6. Landscape: rocks, terraces and water edges
 
