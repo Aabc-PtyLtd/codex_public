@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 430" width="1200" height="430" font-family="Segoe UI, Arial, sans-serif">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#26a69a"/></marker>
+    <style>
+      .card{fill:#fff;stroke:#dbe1e8}
+      .eb{font-size:10px;font-weight:600;letter-spacing:.8px;fill:#00897b}
+      .num{font-size:10px;font-weight:600;fill:#6b3fa0}
+      .h{font-size:18px;font-weight:600;fill:#1a202c;letter-spacing:-.3px}
+      .t{font-size:13px;fill:#1a202c}
+      .m{font-size:12px;fill:#647180}
+      .ar{stroke:#26a69a;stroke-width:2;fill:none;marker-end:url(#a)}
+    </style>
+  </defs>
+  <rect width="1200" height="430" rx="12" fill="#eef1f5"/>
+  <text x="32" y="40" class="eb">PROJECT</text>
+  <text x="32" y="68" font-size="24" font-weight="600" letter-spacing="-.5" fill="#1a202c">Check, fix, deliver, report: every model, every stage</text>
+
+  <g>
+    <rect x="32" y="92" width="260" height="190" rx="10" class="card"/>
+    <circle cx="56" cy="116" r="9" fill="#ece6f5"/><text x="53" y="120" class="num">1</text><text x="72" y="120" class="eb">CHECK</text>
+    <text x="50" y="148" class="h">Alignment</text>
+    <text x="50" y="176" class="t">Types, naming, worksets,</text>
+    <text x="50" y="196" class="t">information level, MIDP</text>
+    <text x="50" y="216" class="t">and the building code</text>
+    <text x="50" y="256" class="m">Green meets, amber fix known,</text>
+    <text x="50" y="272" class="m">red needs a decision</text>
+  </g>
+  <g>
+    <rect x="322" y="92" width="260" height="190" rx="10" class="card"/>
+    <circle cx="346" cy="116" r="9" fill="#ece6f5"/><text x="343" y="120" class="num">2</text><text x="362" y="120" class="eb">FIX</text>
+    <text x="340" y="148" class="h">Fixes</text>
+    <text x="340" y="176" class="t">Each gap with its cause,</text>
+    <text x="340" y="196" class="t">where it is and the action</text>
+    <text x="340" y="216" class="t">that fixes it in Revit</text>
+    <text x="340" y="256" class="m">Every fix is an undoable</text>
+    <text x="340" y="272" class="m">Revit transaction</text>
+  </g>
+  <g>
+    <rect x="612" y="92" width="260" height="190" rx="10" class="card"/>
+    <circle cx="636" cy="116" r="9" fill="#ece6f5"/><text x="633" y="120" class="num">3</text><text x="652" y="120" class="eb">DELIVER</text>
+    <text x="630" y="148" class="h">Timeline and delivery</text>
+    <text x="630" y="176" class="t">Each model's steps against</text>
+    <text x="630" y="196" class="t">the stage's submission and</text>
+    <text x="630" y="216" class="t">the sheets the MIDP plans</text>
+    <text x="630" y="256" class="m">Sets publish to ACC by</text>
+    <text x="630" y="272" class="m">name or MIDP sheet</text>
+  </g>
+  <g>
+    <rect x="902" y="92" width="266" height="190" rx="10" class="card"/>
+    <circle cx="926" cy="116" r="9" fill="#ece6f5"/><text x="923" y="120" class="num">4</text><text x="942" y="120" class="eb">REPORT</text>
+    <text x="920" y="148" class="h">Project status</text>
+    <text x="920" y="176" class="t">Meters per model, a model</text>
+    <text x="920" y="196" class="t">snapshot and an exported</text>
+    <text x="920" y="216" class="t">report for the team</text>
+    <text x="920" y="256" class="m">Any model, any stage, as</text>
+    <text x="920" y="272" class="m">PDF or image</text>
+  </g>
+  <path d="M292 186 H316" class="ar"/><path d="M582 186 H606" class="ar"/><path d="M872 186 H896" class="ar"/>
+  <path d="M1035 282 V300 H162 V288" stroke="#26a69a" stroke-width="2" fill="none" stroke-dasharray="5 5" marker-end="url(#a)"/>
+  <text x="600" y="320" class="m" text-anchor="middle" fill="#00695c">Re-check after each change</text>
+
+  <!-- stages -->
+  <text x="32" y="340" class="eb">WORK STAGES</text>
+  <g font-size="12">
+    <rect x="32" y="352" width="210" height="40" rx="8" fill="#00897b"/><text x="137" y="377" text-anchor="middle" fill="#fff" font-weight="600">Concept Design</text>
+    <rect x="252" y="352" width="210" height="40" rx="8" class="card"/><text x="357" y="377" text-anchor="middle" fill="#1a202c">Schematic Design</text>
+    <rect x="472" y="352" width="210" height="40" rx="8" class="card"/><text x="577" y="377" text-anchor="middle" fill="#1a202c">Detailed Design</text>
+    <rect x="692" y="352" width="210" height="40" rx="8" class="card"/><text x="797" y="377" text-anchor="middle" fill="#1a202c">Technical Design</text>
+    <rect x="912" y="352" width="256" height="40" rx="8" class="card"/><text x="1040" y="377" text-anchor="middle" fill="#1a202c">Construction Documentation</text>
+  </g>
+  <text x="32" y="416" class="m">Each stage asks for its own information level, drawings and submission. Moving stage lists the gaps, it never blocks.</text>
+</svg>

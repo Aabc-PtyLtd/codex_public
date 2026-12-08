@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" font-family="Segoe UI, Arial, sans-serif">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#26a69a"/></marker>
+    <style>
+      .card{fill:#fff;stroke:#dbe1e8}
+      .eb{font-size:10px;font-weight:600;letter-spacing:.8px;fill:#00897b}
+      .num{font-size:10px;font-weight:600;fill:#6b3fa0}
+      .h{font-size:20px;font-weight:600;fill:#1a202c;letter-spacing:-.3px}
+      .t{font-size:13px;fill:#1a202c}
+      .m{font-size:12px;fill:#647180}
+      .chip{font-size:11px;font-weight:600}
+      .ar{stroke:#26a69a;stroke-width:2;fill:none;marker-end:url(#a)}
+    </style>
+  </defs>
+  <rect width="1200" height="420" rx="12" fill="#eef1f5"/>
+  <text x="32" y="40" class="eb">HOW CODEX WORKS</text>
+  <text x="32" y="68" font-size="24" font-weight="600" letter-spacing="-.5" fill="#1a202c">Set the standard once, push it to every model, align them all in bulk</text>
+
+  <!-- 1 Standards -->
+  <g>
+    <rect x="32" y="94" width="352" height="250" rx="10" class="card"/>
+    <circle cx="56" cy="118" r="9" fill="#ece6f5"/><text x="53" y="122" class="num">1</text><text x="72" y="122" class="eb">STANDARDS</text>
+    <text x="52" y="154" class="h">Set once, push in bulk</text>
+    <text x="52" y="184" class="t">Company, region and project tiers.</text>
+    <text x="52" y="204" class="t">Publish a version and send it to every</text>
+    <text x="52" y="224" class="t">model linked to that project.</text>
+    <text x="52" y="254" class="m">Grows with the work: a new model joins</text>
+    <text x="52" y="270" class="m">the project and follows its standard.</text>
+    <rect x="52" y="296" width="78" height="28" rx="6" fill="#6b3fa0"/><text x="91" y="314" text-anchor="middle" class="chip" fill="#fff">Publish</text>
+    <rect x="140" y="296" width="118" height="28" rx="6" fill="#e6f3f0" stroke="#c1ded8"/><text x="199" y="314" text-anchor="middle" class="chip" fill="#00695c">Send to models</text>
+  </g>
+
+  <!-- 2 Project -->
+  <g>
+    <rect x="424" y="94" width="352" height="250" rx="10" class="card"/>
+    <circle cx="448" cy="118" r="9" fill="#ece6f5"/><text x="445" y="122" class="num">2</text><text x="464" y="122" class="eb">PROJECT</text>
+    <text x="444" y="154" class="h">Align and report in bulk</text>
+    <text x="444" y="184" class="t">Check and align every model, list the</text>
+    <text x="444" y="204" class="t">fixes, track delivery and report each</text>
+    <text x="444" y="224" class="t">work stage.</text>
+    <text x="444" y="254" class="m">One model or fifty, the same steps:</text>
+    <text x="444" y="270" class="m">one review for the whole project.</text>
+    <rect x="444" y="296" width="74" height="28" rx="6" fill="#e6f3f0" stroke="#c1ded8"/><text x="481" y="314" text-anchor="middle" class="chip" fill="#00695c">Alignment</text>
+    <rect x="526" y="296" width="52" height="28" rx="6" fill="#e6f3f0" stroke="#c1ded8"/><text x="552" y="314" text-anchor="middle" class="chip" fill="#00695c">Fixes</text>
+    <rect x="586" y="296" width="66" height="28" rx="6" fill="#e6f3f0" stroke="#c1ded8"/><text x="619" y="314" text-anchor="middle" class="chip" fill="#00695c">Delivery</text>
+    <rect x="660" y="296" width="60" height="28" rx="6" fill="#e6f3f0" stroke="#c1ded8"/><text x="690" y="314" text-anchor="middle" class="chip" fill="#00695c">Report</text>
+  </g>
+
+  <!-- 3 Develop -->
+  <g>
+    <rect x="816" y="94" width="352" height="250" rx="10" fill="#fff" stroke="#6b3fa0"/>
+    <circle cx="840" cy="118" r="9" fill="#ece6f5"/><text x="837" y="122" class="num">3</text><text x="856" y="122" class="eb" fill="#6b3fa0" style="fill:#6b3fa0">DEVELOP</text>
+    <text x="836" y="154" class="h">Tools and workflows</text>
+    <text x="836" y="184" class="t">Published tools for every stage, and</text>
+    <text x="836" y="204" class="t">workflows you script in the live model</text>
+    <text x="836" y="224" class="t">and share with your team.</text>
+    <text x="836" y="254" class="m">Sent and received like the standard,</text>
+    <text x="836" y="270" class="m">and re-checked against it like any work.</text>
+    <rect x="836" y="296" width="56" height="28" rx="6" fill="#f4effa" stroke="#d9cbec"/><text x="864" y="314" text-anchor="middle" class="chip" fill="#6b3fa0">Tools</text>
+    <rect x="900" y="296" width="80" height="28" rx="6" fill="#f4effa" stroke="#d9cbec"/><text x="940" y="314" text-anchor="middle" class="chip" fill="#6b3fa0">Workflows</text>
+    <rect x="988" y="296" width="56" height="28" rx="6" fill="#f4effa" stroke="#d9cbec"/><text x="1016" y="314" text-anchor="middle" class="chip" fill="#6b3fa0">Share</text>
+  </g>
+
+  <path d="M384 219 H418" class="ar"/>
+  <path d="M776 219 H810" class="ar"/>
+  <path d="M992 344 V370 H600 V352" stroke="#26a69a" stroke-width="2" fill="none" stroke-dasharray="5 5" marker-end="url(#a)"/>
+  <text x="796" y="392" class="m" text-anchor="middle" style="fill:#00695c">New work is re-checked against the standard</text>
+</svg>
