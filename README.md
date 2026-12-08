@@ -15,8 +15,7 @@
   <a href="#project-align-and-report-in-bulk">Project</a> ·
   <a href="#develop-tools-and-workflows">Develop</a> ·
   <a href="#case-studies">Case studies</a> ·
-  <a href="#roadmap">Roadmap</a> ·
-  <a href="#how-it-started">How it started</a>
+  <a href="#roadmap">Roadmap</a>
 </p>
 
 ---
@@ -26,8 +25,18 @@
 Every office has a standard, and almost every project drifts from it. Types are renamed, values are typed by hand,
 a new model starts from an old template, and the gaps show up late, one model at a time, checked by hand.
 
-Codex turns the standard into something that is **set once, pushed to models in bulk and aligned in bulk**. The
-scale changes, the principles do not: a single project held to the company standard, and an intense BIM project
+Codex started as a way of seeing where that happens. Every file on a project (emails, meeting notes, building
+codes, delivery plans, office standards, precedents, research, screen recordings, sketches and models) is mapped in
+[Obsidian](https://obsidian.md), each one a note linked to the others, so the connections are found and tracked as
+the project moves. The vault lives in OneDrive, so the map is always at hand, on any machine. In the graph below each cluster is a topic, and the busiest ones are the tasks that came up again
+and again.
+
+<p align="center"><img src="images/obsidian-graph.png" alt="A graph of every file on a project, linked as notes: clusters of sources around shared topics" width="70%"></p>
+
+<img src="images/origin-map.svg" alt="Project files connect to the patterns that kept repeating, and each pattern became a part of Codex" width="100%">
+
+Every part of Codex is one of those patterns made into a tool, and they all lead back to the standard. Codex turns
+the standard into something that is **set once, pushed to models in bulk and aligned in bulk**. The scale changes, the principles do not: a single project held to the company standard, and an intense BIM project
 with more than 50 models, are distributed and aligned in exactly the same way.
 
 Codex rests on three principles:
@@ -366,20 +375,6 @@ undo that. In the example above, the sprinkler drops end 155 to 573 mm below the
   model's issues sit beside its own checks. *Planned, once Autodesk Platform Services access is in place.*
 - **An open workflow library**, where users share and improve each other's workflows. *Planned.*
 - **More of the time board measured**, tool by tool.
-
-## How it started
-
-<p align="center"><img src="images/obsidian-graph.png" alt="A graph of linked notes: clusters of sources around shared topics" width="70%"></p>
-
-Codex grew out of a habit of mapping scattered information in [Obsidian](https://obsidian.md): emails, meeting
-notes, building codes, delivery plans, office standards, precedents, research and screen recordings, each a note,
-linked to the others and laid out on canvases until the patterns showed. The graph above is that map. Each cluster
-is a topic, and the busiest ones are the tasks that came up again and again.
-
-<img src="images/origin-map.svg" alt="Notes and sources connect to the patterns that kept repeating, and each pattern became a part of Codex" width="100%">
-
-Every part of Codex is one of those patterns made into a tool. The same way of working carries on in the
-workflow library: a task is mapped once, connected to the standard it must meet, and then anyone can run it.
 
 ## About this repository
 
