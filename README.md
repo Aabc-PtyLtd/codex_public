@@ -27,7 +27,18 @@
 
 **[Open the live board](https://aabc-ptyltd.github.io/codex_public/board/)**: every tool in the current release, grouped
 by family. Each card shows the releases, the time with the tool and, below the line, the same task by hand. On the
-right, every release plotted over time. Click a family or a tool to see what it does.
+right, every release plotted over time. Click a family or a tool to see what it does. It is a read-only copy,
+refreshed with each release.
+
+**Time saved.** Every tool is measured against the manual task it replaces, so the board doubles as the record of
+time saved: what a task took by hand, and what it takes now.
+
+| Task | By hand | With Codex |
+|---|---|---|
+| Rhino panels to Revit | 8 hours | 5 minutes for 200 panels |
+| Floor shaping and landscape points | 2 hours | 1 minute for 5,000 points |
+
+Figures from the October 2026 benchmarks. More tools are being measured.
 
 ## Why Codex
 
@@ -252,24 +263,6 @@ model stays light. Rocks can also be scattered from a source model or used as cl
 **Floor shaping: 2 hours by hand, 1 minute for 5,000 points.**
 
 <img src="images/rocksculpt.png" alt="RockSculpt page in Codex" width="100%">
-
-### Time saved
-
-<a href="https://aabc-ptyltd.github.io/codex_public/board/"><img src="images/time-saved.png" alt="Production time board: tools released and in development, and the manual work they replace" width="100%"></a>
-
-**[Open the live board](https://aabc-ptyltd.github.io/codex_public/board/)**: every tool in the current release, with its
-release history, the time the task takes by hand and the time with the tool. Click a family or a tool to see what it
-does. It is a read-only copy, refreshed with each release.
-
-Every tool is tracked against the manual task it replaces. The board shows released and in-development tools along
-the top and the manual work they replace below.
-
-| Task | By hand | With Codex |
-|---|---|---|
-| Rhino panels to Revit | 8 hours | 5 minutes for 200 panels |
-| Floor shaping and landscape points | 2 hours | 1 minute for 5,000 points |
-
-Figures from the October 2026 benchmarks. More tools are being measured.
 
 ### Workflows: script it, save it, share it
 
