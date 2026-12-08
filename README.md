@@ -208,7 +208,7 @@ areas were generated 240 times across the GFA, BUA and NIA schemes.
 Every room the office has solved (laundries, kitchens, bathrooms, bars, back of house) at every size it comes in.
 Each size carries its 2D plan, its native Revit content and a 3D reference you can turn, cut and dimension.
 
-<img src="images/library-revit.png" alt="Library open inside Revit: choose a size, place a planning box" width="100%">
+<img src="images/library-revit.png" alt="Library open inside Revit: the 25 m² bathroom standard as a 3D reference, ready to add to the programme or place as a planning box" width="100%">
 
 Choose a size, add it to the room programme or place a planning box in Revit, then drop in the plan or the geometry.
 Move a box and run it again: the content follows.
