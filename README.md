@@ -248,7 +248,11 @@ model stays light. Rocks can also be scattered from a source model or used as cl
 
 ### Time saved
 
-<img src="images/time-saved.png" alt="Production time board: tools released and in development, and the manual work they replace" width="100%">
+<a href="https://aabc-ptyltd.github.io/codex_public/board/"><img src="images/time-saved.png" alt="Production time board: tools released and in development, and the manual work they replace" width="100%"></a>
+
+**[Open the live board](https://aabc-ptyltd.github.io/codex_public/board/)**: every tool in the current release, with its
+release history, the time the task takes by hand and the time with the tool. Click a family or a tool to see what it
+does. It is a read-only copy, refreshed with each release.
 
 Every tool is tracked against the manual task it replaces. The board shows released and in-development tools along
 the top and the manual work they replace below.

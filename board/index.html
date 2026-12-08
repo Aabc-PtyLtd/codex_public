@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Codex BIM + AR/LS | Tools and time</title><link rel="stylesheet" href="ui.css"><script>window.CODEX_STATIC=true</script><script src="ui.js" defer></script></head>
+<body>
+<header><button class="brand" id="brandDeck" title="Open the Codex overview in PowerPoint" aria-label="Open the Codex overview in PowerPoint"><b>CODEX</b><span>BIM + AR/LS</span></button><nav aria-label="Dashboard views">
+<button data-page="board" aria-current="page">Overview</button><button data-page="extended">Codex tools</button><button data-page="tools">Tool actions</button><button data-page="report">Time report</button></nav><button class="primary" id="quickTiming">Enter timings</button><button id="github" title="Open issues and branches of the Codex repository">GitHub</button><span class="snapshot-note">Read-only snapshot, 8 Dec 2026</span><button id="sources">Sources</button></header>
+<main>
+<section id="board" aria-label="Interactive production roadmap">
+<div class="map-heading"><h1>CODEX BIM + AR/LS</h1><div class="trajectory-heading">Trajectory<br><strong>Saving time building for the future</strong></div></div>
+<div id="liveMap">
+<div class="map-filters"><div class="map-filter-row"><label class="grow">Find a tool<input id="mapQuery" type="search" placeholder="Search actions, workflows or tested builds"></label>
+<label>Source<select id="mapSource"><option value="">All sources</option><option value="Codex">Codex development</option><option value="BIM">BIM add-in</option></select></label>
+<label>Cards<select id="mapCardType"><option value="category">Categories</option><option value="tool">Individual tools</option></select></label>
+</div><details class="more-filters"><summary id="filterSummary">Filter by category or timing</summary><div class="map-filter-row">
+<label>Reporting<select id="mapEvidence"><option value="all">All actions</option><option value="reported">Reported</option><option value="unreported">Unreported</option><option value="measured">Measured</option><option value="gain">Time saved</option><option value="loss">Extra time spent</option><option value="zero">No time change</option></select></label>
+<label>Timing environment<select id="mapEnvironment"><option value="">Test + production</option><option>Test</option><option>Production</option></select></label>
+<button id="mapReset">Reset filters</button></div><div id="mapFamilies" role="group" aria-label="Filter by family"></div></details></div>
+<div class="map-results"><span id="mapCount" class="meta" role="status"></span></div>
+<div class="roadmap" id="roadmap">
+<section class="road-left" aria-label="Tools on the roadmap"><div class="road-cap"><h2>Released &amp; in development</h2><div class="road-pager"><button id="roadPrev" aria-label="Previous cards">‹</button><button id="roadNext" aria-label="Next cards">›</button></div></div><div id="roadScroller" tabindex="0" aria-label="Scroll tool cards horizontally"><div id="roadCards"></div></div></section>
+<section class="road-right" aria-label="Time saved trajectory"><span id="axisGrip" role="separator" tabindex="0" aria-orientation="vertical" aria-label="Move the time-saved axis" aria-valuemin="45" aria-valuemax="88" aria-valuenow="75" title="Drag to move the axis. Use arrow keys to adjust or double-click to fit.">‹ ›</span><div class="road-cap"><h2>Time saved</h2><span id="trajectoryStatus"></span></div>
+<div id="mapChart"></div><div class="future-axis"><span>Future</span></div>
+<div class="road-outlook"><div><h3>Scope</h3><p>Office processes and production time</p></div><div><h3>Roadmap</h3><p>Who uses each tool and when</p></div><div><h3>Execution</h3><p>Tested builds and measured savings</p></div></div></section></div>
+</div></section>
+<section id="extended" class="sheet" hidden aria-labelledby="extendedTitle">
+<div class="map-heading"><h1 id="extendedTitle">Codex tools</h1><div class="trajectory-heading">Tiers<br><strong>Standards, project and development</strong></div></div>
+<p class="note">Browse the three Codex tiers and jump to their tools. Select a tool to see what it does and its timings.</p>
+<div class="between extended-controls"><span id="overviewCount" class="meta"></span><label><input type="checkbox" id="reportedOnly">Reported tools only</label></div>
+<div id="tierLinks" class="row"></div><div id="overviewActions"></div>
+</section>
+<section id="tools" class="sheet" hidden><div class="map-heading"><h1>Tool actions</h1><div class="trajectory-heading">Catalogue<br><strong>Every tool and action in the release</strong></div></div>
+<div class="filters"><label>Family<select id="family"></select></label><label class="grow">Find a tool<input id="search" type="search" placeholder="Search actions, workflows or commands"></label></div><p class="meta"><span id="actionCount"></span></p><div id="actionList"></div></section>
+<section id="report" class="sheet" hidden><div class="map-heading"><h1>Time report</h1><div class="trajectory-heading">Measured<br><strong>Time by hand against time with the tool</strong></div></div>
+<div class="filters"><a class="button" id="exportCsv" href="#" download="Codex time report.csv">Export all comparisons</a><label>Environment<select id="envFilter"><option>Production</option><option>Test</option><option>All</option></select></label><label>Family<select id="reportFamily"></select></label><label>Tested build<select id="buildFilter"><option value="">All builds</option></select></label><label>Project<input id="projectFilter" type="search" placeholder="All projects"></label></div>
+<div id="metrics"></div><div id="reportBody"></div></section>
+</main><dialog id="drawer"><div class="dialog-top"><span id="context"></span><button id="dismiss" aria-label="Close panel">Close ×</button></div><div id="detail"></div></dialog>
+<div id="notice" role="status" hidden></div><div id="loading" role="status">Reading local tool sources…</div>
+</body></html>
