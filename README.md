@@ -158,12 +158,26 @@ coordinates and the four things to fix first.
 Develop is the fun part, and it is about the user. It holds the tools published to your project, and the
 workflows: tasks you script once in the live model and then share, so the whole team can run them.
 
-### Published tools
+### One page: tools on the left, workflows on the right
 
-<img src="images/development-page.png" alt="Development page, Published tab: the tools shared with the project, grouped by Plan, Bring in, Develop, Document and Landscape" width="100%">
+<img src="images/development-page.png" alt="Development page: the workflow route across the top, published tools by section on the left, and every workflow on the right" width="100%">
 
-The **Published** tab lists the tools shared with your project, region and company, in the order a project uses
-them. Like the standard, they are published once and reach everyone on the project.
+The Development page shows everything at once, with nothing hidden in tabs:
+
+- **Across the top, the route a workflow travels.** *Do it in Ask* (try a task on the live model), then *Yours* (save
+  it as a workflow, only you see it), then *Published* (to the project, region or company) or the *Case studies*
+  that come with Codex. Each step shows its count, and the five sections show how many workflows each one holds.
+  Click a step or a section to jump to it.
+- **On the left, the published tools by section:** Plan, Bring in, Develop, Document and Landscape, each in its own
+  colour, with how many tools and how many workflows it has.
+- **On the right, every workflow**, in the order it travels: yours, published, then the case studies. Each row says
+  what it does, its section, and whether it only reads the model or changes it. The play button runs it in Ask.
+- **The two sides are linked.** Point at a section and its workflows light up; point at a workflow and its section
+  and its steps on the route light up. Click a workflow to open its detail: what it asks, its steps, the only tools
+  it may use, what it never does, and who published each version.
+
+Like the standard, tools and workflows are published once and reach everyone on the project. The tools, in the
+order a project uses them:
 
 | Step | Tools |
 |---|---|
@@ -314,17 +328,16 @@ kept in a ledger, so a later workflow can find them and change them again instea
 
 #### Where workflows are saved and how they run
 
-<img src="images/workflows-page.png" alt="Development page, Workflows tab: my workflows, then the workflows shared with you, each with Run in Ask" width="100%">
+Workflows live on the same Development page as the tools, on the right, grouped by where they are on their route:
 
-The **Workflows** tab sits next to Published on the Development page:
-
-- **My workflows.** Saved from Ask with **Save as workflow**. The steps that worked become its steps, and the values
-  you gave become questions for next time. Only you see them.
-- **Publish.** Choose the project, region or company, give it a version and a note. It becomes a frozen version for
-  everyone there. A project workflow shows only on models of that project.
-- **Shared with you.** What is published to your project, region and company, plus the case studies that ship with
-  Codex, each with its version, how many steps, what it asks for, and whether it reads only or changes the model.
-- **Run in Ask** starts it.
+- **Yours, not published.** Saved from Ask with **Save as workflow**. The steps that worked become its steps, and the
+  values you gave become questions for next time. Only you see them.
+- **Publish.** Choose its section, the project, region or company, a version and a note. It becomes a frozen version,
+  leaves Yours and joins Published under its section, where the tools of that section show its count.
+- **Published.** What is shared to your project, region and company, each with its section, its version and whether
+  it reads only or changes the model.
+- **Case studies.** Ready made, they come with Codex.
+- **Run in Ask** starts any of them, from its row or its detail.
 
 <img src="images/workflow-in-action.gif" alt="A workflow in action: one line in Ask starts Services below the ceiling, which works through its steps to a close-up 3D axo" width="100%">
 
