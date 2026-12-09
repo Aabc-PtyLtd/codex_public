@@ -23,9 +23,9 @@
 
 ## Toolkit
 
-<a href="https://aabc-ptyltd.github.io/codex_public/board/"><img src="images/toolkit-board.png" alt="Codex toolkit board: every tool family with its releases, the time with the tool and the time by hand" width="100%"></a>
+<a href="https://aabc-ptyltd.github.io/codex_stripped/board/"><img src="images/toolkit-board.png" alt="Codex toolkit board: every tool family with its releases, the time with the tool and the time by hand" width="100%"></a>
 
-**[Open the live board](https://aabc-ptyltd.github.io/codex_public/board/)**: every tool in the current release, grouped
+**[Open the live board](https://aabc-ptyltd.github.io/codex_stripped/board/)**: every tool in the current release, grouped
 by family. Each card shows the releases, the time with the tool and, below the line, the same task by hand. On the
 right, every release plotted over time. Click a family or a tool to see what it does. It is a read-only copy,
 refreshed with each release.
