@@ -16,6 +16,7 @@
   <a href="#project-align-and-report-in-bulk">Project</a> ·
   <a href="#develop-tools-and-workflows">Develop</a> ·
   <a href="#case-studies">Case studies</a> ·
+  <a href="#case-study-a-curtain-family-from-a-picture-with-claude">Claude + MCP</a> ·
   <a href="#roadmap">Roadmap</a>
 </p>
 
@@ -369,6 +370,50 @@ What the workflow does, every time in the same form:
 It only reads the model. The one thing it changes is the section box of the person's own 3D view, and it offers to
 undo that. In the example above, the sprinkler drops end 155 to 573 mm below the ceiling, and the same check found a
 1000 x 700 supply duct passing up through it.
+
+### Case study: a curtain family from a picture, with Claude
+
+<img src="images/codex-mcp-family.gif" alt="Claude and the Codex MCP server: generated totem models are pasted into a chat, Claude reads how GeometryConvert builds families, then builds a curtain panel family and places it as a screen wall in Revit" width="100%">
+
+*Sped up. [Watch the video (MP4)](images/codex-mcp-family.mp4).*
+
+The same MCP server that runs Ask also connects to Claude on the desktop. Here a designer found a reference picture
+of carved totems, generated a few 3D versions in an image-to-3D tool, pasted them into Claude and wrote one line:
+*"In my Revit project, please use GeometryConvert logic and create this as a curtain family in my opened project."*
+
+What Claude did through Codex:
+
+1. **Checked Revit first.** Which Revit is open, which model, and whether the 3D file was on disk. It was not, so it
+   modelled the four totems as solids from the pictures instead.
+2. **Learned the house way before building.** It read how GeometryConvert builds families: the family template, the
+   origin and the parameters Codex families use. Then it built the totems through that same route.
+3. **Recovered from known failures.** Nine of the first 48 solids failed on boolean joins. Revolved bodies do not take
+   planar cuts, so it rebuilt the parts as overlapping solids without booleans: 73 forms, no failures.
+4. **Placed it and looked.** A curtain wall of four 350 mm panels, Totem 1 to 4, then a named 3D axo to check it.
+   It saw that the cross pieces read like thin propellers, rebuilt them as rounded fins, and replaced the family,
+   its type and the wall in one transaction.
+5. **Left a real family.** The wall repeats every 1400 mm, a bay at the end shows only the totems that fit, the
+   totems stretch or stop with the wall height, and the materials are type parameters. The families are saved in
+   the Codex family folder for the next project.
+
+#### Why it works: the MCP is backed by tested code
+
+A language model writing Revit code from nothing gets a lot wrong: the wrong template, the wrong units, transactions
+left open, geometry Revit refuses. Codex does not ask it to start from nothing.
+
+- **Tested routes, not improvised ones.** Every Codex tool wraps code that already runs in the published tools:
+  GeometryConvert's family builder, the standards checks, the alignment, the area builder. The model chooses and
+  combines proven steps, so far more attempts work the first time.
+- **Read before write.** Tools to read the model, the standard and how a Codex tool does its job come first. The
+  model works the way Codex works, so its result fits the standard instead of fighting it.
+- **Same rules every time.** Names, origins, parameters and materials follow the Codex conventions, so a family made
+  in a chat behaves like any other Codex family.
+- **Look, then fix.** The model checks its own work with pictures from named 3D views and sheets, and corrects what
+  looks wrong before handing over.
+- **Safe by design.** Each change is one named step and one Undo, unexpected deletions roll the edit back, and the
+  server listens on the user's own machine only.
+- **Repeatable.** When a run like this goes well, it is saved as a workflow and published like the standard, so the
+  next person gets the tested steps, not a blank chat.
 
 ## Roadmap
 
